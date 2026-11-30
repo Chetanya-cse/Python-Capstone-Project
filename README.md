@@ -1,6 +1,6 @@
 # Python-Capstone-Project
-## Simple Calculator Project
-# Simple Calculator
+## Scientific Calculator Project
+# Scientific Calculator
 
 A simple, lightweight calculator application for performing basic arithmetic operations.
 
